@@ -1,5 +1,5 @@
 {
-  "name": "mcguffin/acf-customizer",
+  "name": "itinerisltd/acf-customizer",
   "description": "Use ACF Fields in customizer.",
   "type": "wordpress-plugin",
   "minimum-stability": "dev",
